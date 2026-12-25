@@ -1,0 +1,9 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;background:#02040c;color:#ffe3a1;font-family:Georgia,serif}
+body{background:radial-gradient(ellipse at 50% 65%,#122248 0%,#07102a 45%,#02040c 100%)}
+#escena{position:fixed;inset:0;touch-action:none}
+#escena canvas{display:block}
+#titulo{position:fixed;top:calc(3vh + env(safe-area-inset-top,0px));width:100%;text-align:center;font:400 clamp(44px,9vmin,96px) 'Great Vibes',cursive;text-shadow:0 0 12px #ffbe45,0 0 34px #ff9d0088;pointer-events:none;opacity:0;animation:aparece 3s 11s forwards}
+@keyframes aparece{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+#repetir{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));padding:9px 18px;border:1px solid #ffd97a88;border-radius:30px;background:#0008;color:inherit;font:inherit;cursor:pointer}
+#repetir:focus-visible{outline:2px solid #fff}
